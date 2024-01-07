@@ -17,15 +17,15 @@ Sådan hjælper du appen med at blive bedre og undgå fejl klik [her](Hjælp%20a
 - [Prisen er negativ](<Når Flowkort/Prisen er negativ.md>)
 - [Prisen er billigst mellem](<Når Flowkort/Prisen er billigst mellem.md>)
 - [Ny time er startet](<Når Flowkort/Ny time er startet.md>)
-- [Den billigste periode mellem to klokkeslet](<Når Flowkort/Den billigste periode mellem.md>)
+- [Den billigste periode mellem to klokkeslæt](<Når Flowkort/Den billigste periode mellem.md>)
 
 
 ### Og flow kort
 - [Prisen er højere/lavere end gennemsnitsprisen](<Og Flowkort/Pris højere lavere end gennemsnit.md>)
 - [Prisen er over/under](<Og Flowkort/Pris over under.md>)
-- [Prisen er under gennemsnitsprisen mellem klokkeslet](<Og Flowkort/Pris under gennemsnitspris mellem klokkeslet.md>)
+- [Prisen er under gennemsnitsprisen mellem klokkeslæt](<Og Flowkort/Pris under gennemsnitspris mellem klokkeslet.md>)
 - [Er i den billigste periode](<Og Flowkort/Er i den billigste periode.md>)
-- [Er i den billigste periode mellem klokkeslet](<Og Flowkort/Er i den billigste periode mellem klokkeslet.md>)
+- [Er i den billigste periode mellem klokkeslæt](<Og Flowkort/Er i den billigste periode mellem klokkeslet.md>)
 
 ## Donationer
 Der er flere der har spurgt om man kan donere penge til appen. Det tager jeg og Claus Elman ikke imod på nuværende tidspunkt. Da vi bruger dette som et hobby projekt og ikke en indtægtskilde.
