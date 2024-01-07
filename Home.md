@@ -10,8 +10,7 @@ Sådan hjælper du appen med at blive bedre og undgå fejl klik [her](Hjælp%20a
 
 ### Når Flow Kort
 - [Nye priser modtages](https://github.com/tobias-moeller/dk.billigkwh.homey/wiki/Nye-priser-modtages)
-- [Prisen er større end gennemsnitsprisen](<Når Flowkort/Prisen større mindre gennemsnit.md>)
-- [Prisen er mindre end gennemsnitsprisen](<Når Flowkort/Prisen større mindre gennemsnit.md>)
+- [Prisen er større end gennemsnitsprisen](https://github.com/tobias-moeller/dk.billigkwh.homey/wiki/Prisen-er--eller-mindre-end-gennemsnitsprisen)
 - [Den billigste time begynder](https://github.com/tobias-moeller/dk.billigkwh.homey/wiki/Den-billigste-time-begynder)
 - [Den dyreste time begynder](https://github.com/tobias-moeller/dk.billigkwh.homey/wiki/Den-dyreste-time-begynder)
 - [Prisen er negativ](https://github.com/tobias-moeller/dk.billigkwh.homey/wiki/Prisen-er-negativ)
