@@ -1,3 +1,5 @@
+ ![alt text](https://i.ibb.co/mR09K6F/new-prices.png)
+
  Dette flow bliver triggeret når appen henter priser fra [www.billigkwh.dk](www.billigkwh.dk). Dette sker når avancerede indstillinger bliver ændret og en gang dagligt et tilfældig tidspunkt mellem klokken 14 og 15.
 
  ## Tokens
