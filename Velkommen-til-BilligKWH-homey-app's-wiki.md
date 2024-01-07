@@ -1,4 +1,3 @@
-# Velkommen til BilligKWH homey app's wiki
 BilligKWH's app hjælper dig med at lave flows baseret på elpriserne fra dit elselskab. Du kan spare mange penge på at oplade din bil, rense din pool, vaske tøj og meget mere med denne app.
 
 Denne wiki vil lære dig hvordan du kan bruge BilligKWH's homey app. Du vil få en gennemgående guide til de specifikke flow kort, hvordan de fungere, for at du kan anvende det smart.
