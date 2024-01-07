@@ -1,7 +1,7 @@
 # Installation af homey app
 Du kan installere BilligKWH appen [her](https://homey.app/da-dk/app/dk.billigkwh.homey/BilligKWH/)
 
-![alt text](images/installer.png)
+![alt text](https://i.ibb.co/NrszgsP/installer.png)
 
 ## Tilføj enhed til din homey
 Klik på tilføj enhed i venstre hjørne på din homey's startside.
