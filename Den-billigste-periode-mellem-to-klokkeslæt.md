@@ -23,7 +23,7 @@
 ## Sådan beregnes den billigste periode
 
 Hvis vi tager dette kort med disse argumenter. Kan vi gå ud fra det.
- ![alt text](https://imgbb.com/"><img src="https://i.ibb.co/gPK5j5K/example-lowest-period-between.png)
+ ![alt text](https://i.ibb.co/gPK5j5K/example-lowest-period-between.png)
 
 Her er der 4 klokkeslæt vi kan beregne priser ud fra (15, 16, 17, 18).
 Da vi har en periode på 3 timer, går vi igennem listen med klokkeslæt med alle muligheder for sammenhængende timer og beregner gennemsnittet for hver mulighed, til vi har fundet den billigste. Jeg har lavet et grafisk eksempel nedenfor. I dette eksempel vil flowet udløses kl 15, da gennemsnitsprisen er billigst i de næste timer.
