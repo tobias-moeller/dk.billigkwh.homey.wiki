@@ -1,4 +1,3 @@
-# Hjælp appen med at blive bedre
 I denne sektion vil jeg hjælpe jer, med at kunne gøre appen bedre og undgå at du fejlrapporterer fejl.
 
 ### Opdaget en fejl
