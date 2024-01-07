@@ -3,7 +3,7 @@ BilligKWH's app hjælper dig med at lave flows baseret på elpriserne fra dit el
 
 Denne wiki vil lære dig hvordan du kan bruge BilligKWH's homey app. Du vil få en gennemgående guide til de specifikke flow kort, hvordan de fungere, for at du kan anvende det smart.
 
-Første skridt er at tjekke hvordan du installere appen [her](Installation.md)
+Første skridt er at tjekke hvordan du installere appen [her](https://github.com/tobias-moeller/dk.billigkwh.homey/wiki/Installation)
 
 Sådan hjælper du appen med at blive bedre og undgå fejl klik [her](Hjælp%20appen.md)
 
