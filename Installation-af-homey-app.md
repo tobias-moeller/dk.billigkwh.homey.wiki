@@ -1,4 +1,3 @@
-# Installation af homey app
 Du kan installere BilligKWH appen [her](https://homey.app/da-dk/app/dk.billigkwh.homey/BilligKWH/)
 
 ![alt text](https://i.ibb.co/NrszgsP/installer.png)
