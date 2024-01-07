@@ -18,15 +18,15 @@ Sådan hjælper du appen med at blive bedre og undgå fejl klik [her](https://gi
 - [Prisen er negativ](https://github.com/tobias-moeller/dk.billigkwh.homey/wiki/Prisen-er-negativ)
 - [Den billigste periode mellem to klokkeslæt](https://github.com/tobias-moeller/dk.billigkwh.homey/wiki/Den-billigste-periode-mellem-to-klokkesl%C3%A6t)
 - [Ny time er startet](https://github.com/tobias-moeller/dk.billigkwh.homey/wiki/Ny-time-er-startet)
-- [Den billigste periode mellem to klokkeslet](https://github.com/tobias-moeller/dk.billigkwh.homey/wiki/Prisen-er-billigst-mellem-klokkesl%C3%A6t)
+- [Den billigste periode mellem to klokkeslæt](https://github.com/tobias-moeller/dk.billigkwh.homey/wiki/Prisen-er-billigst-mellem-klokkesl%C3%A6t)
 
 
 ### Og flow kort
 - [Prisen er højere/lavere end gennemsnitsprisen](https://github.com/tobias-moeller/dk.billigkwh.homey/wiki/Prisen-er-h%C3%B8jere-lavere-end-gennemsnitsprisen)
 - [Prisen er over/under](https://github.com/tobias-moeller/dk.billigkwh.homey/wiki/Prisen-er-over-under)
-- [Prisen er under gennemsnitsprisen mellem klokkeslet](https://github.com/tobias-moeller/dk.billigkwh.homey/wiki/Prisen-er-under-gennemsnitsprisen-mellem-klokkesl%C3%A6t)
+- [Prisen er under gennemsnitsprisen mellem klokkeslæt](https://github.com/tobias-moeller/dk.billigkwh.homey/wiki/Prisen-er-under-gennemsnitsprisen-mellem-klokkesl%C3%A6t)
 - [Er i den billigste periode](https://github.com/tobias-moeller/dk.billigkwh.homey/wiki/Er-i-den-billigste-periode)
-- [Er i den billigste periode mellem klokkeslet](https://github.com/tobias-moeller/dk.billigkwh.homey/wiki/Er-i-den-billigste-periode-mellem-klokkesl%C3%A6t)
+- [Er i den billigste periode mellem klokkeslæt](https://github.com/tobias-moeller/dk.billigkwh.homey/wiki/Er-i-den-billigste-periode-mellem-klokkesl%C3%A6t)
 
 ## Donationer
 Der er flere der har spurgt om man kan donere penge til appen. Det tager jeg og Claus Elman ikke imod på nuværende tidspunkt. Da vi bruger dette som et hobby projekt og ikke en indtægtskilde.
