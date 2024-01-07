@@ -12,7 +12,7 @@ Sådan hjælper du appen med at blive bedre og undgå fejl klik [her](Hjælp%20a
 - [Nye priser modtages](<Når Flowkort/Nye priser modtages>)
 - [Prisen er større end gennemsnitsprisen](<Når Flowkort/Prisen større mindre gennemsnit.md>)
 - [Prisen er mindre end gennemsnitsprisen](<Når Flowkort/Prisen større mindre gennemsnit.md>)
-- [Den billigste time begynder](<Når Flowkort/Den billigste time begynder.md>)
+- [Den billigste time begynder](https://github.com/tobias-moeller/dk.billigkwh.homey/wiki/Den-billigste-time-begynder)
 - [Den dyreste time begynder](<Når Flowkort/Den dyreste time begynder.md>)
 - [Prisen er negativ](<Når Flowkort/Prisen er negativ.md>)
 - [Prisen er billigst mellem](<Når Flowkort/Prisen er billigst mellem.md>)
